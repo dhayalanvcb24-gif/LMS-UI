@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - University LMS</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <h3>LMS</h3>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html">Courses</a>
+      <a href="assignments.html">Assignments</a>
+      <a class="active" href="profile.html">Profile</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Top Header -->
+    <header class="topbar">
+      <h2>User Profile</h2>
+      <div class="topbar-right">
+        <div class="user-info">
+          <div class="user-name">
+            <strong>Profile Settings</strong>
+            <span>View & Manage</span>
+          </div>
+          <img src="images/profile.jpg" alt="Profile" class="avatar">
+        </div>
+      </div>
+    </header>
+
+    <!-- Profile Content -->
+    <section class="content">
+
+      <!-- Profile Card -->
+      <article class="profile-card">
+        <img src="images/profile.jpg" alt="Dhayalan V" class="profile-img">
+        <h3>Dhayalan V</h3>
+        <p><strong>Roll Number:</strong> CSBS001</p>
+        <p><strong>Department:</strong> Cyber Security</p>
+        <p><strong>Year:</strong> 3rd Year</p>
+      </article>
+
+      <!-- Profile Details Section -->
+      <section style="max-width: 600px; margin: 0 auto;">
+
+        <!-- Personal Information -->
+        <div class="card" style="margin-bottom: 20px;">
+          <h3>Personal Information</h3>
+          <form class="profile-form">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" value="dhayalan@email.com" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" value="+91 98765 43210" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth</label>
+              <input type="date" id="dob" value="2003-05-15" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="gender">Gender</label>
+              <input type="text" id="gender" value="Male" readonly>
+            </div>
+          </form>
+        </div>
+
+        <!-- Academic Information -->
+        <div class="card" style="margin-bottom: 20px;">
+          <h3>Academic Information</h3>
+          <form class="profile-form">
+            <div class="form-group">
+              <label for="college">College/Institute</label>
+              <input type="text" id="college" value="XYZ University" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="department">Department</label>
+              <input type="text" id="department" value="Cyber Security" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="enrollment">Enrollment Number</label>
+              <input type="text" id="enrollment" value="CSBS001/2022" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="year">Current Year</label>
+              <input type="text" id="year" value="3rd Year (2024-2025)" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="cgpa">CGPA</label>
+              <input type="text" id="cgpa" value="8.52 / 10" readonly>
+            </div>
+          </form>
+        </div>
+
+        <!-- Address Information -->
+        <div class="card" style="margin-bottom: 20px;">
+          <h3>Address Information</h3>
+          <form class="profile-form">
+            <div class="form-group">
+              <label for="address">Street Address</label>
+              <input type="text" id="address" value="123 Main Street, Apt 4B" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" value="Chennai" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="state">State</label>
+              <input type="text" id="state" value="Tamil Nadu" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="zip">Postal Code</label>
+              <input type="text" id="zip" value="600001" readonly>
+            </div>
+          </form>
+        </div>
+
+        <!-- Account Settings -->
+        <div class="card" style="margin-bottom: 20px;">
+          <h3>Account Settings</h3>
+          <p style="color: var(--text-light); margin-bottom: 15px;">
+            For security reasons, most profile information is read-only. 
+            Contact your administrator to make changes to your account.
+          </p>
+          <button class="btn btn-primary" disabled style="opacity: 0.6; cursor: not-allowed;">
+            Edit Profile
+          </button>
+          <button class="btn" style="margin-left: 10px; background-color: var(--primary);">
+            Change Password
+          </button>
+        </div>
+
+        <!-- Account Activity -->
+        <div class="card">
+          <h3>Recent Activity</h3>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border);">
+              <p style="margin: 0;"><strong>Logged In</strong></p>
+              <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-light);">Today at 09:30 AM</p>
+            </li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border);">
+              <p style="margin: 0;"><strong>Assignment Submitted</strong> - LMS UI Design</p>
+              <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-light);">Feb 9, 2026 at 11:45 PM</p>
+            </li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border);">
+              <p style="margin: 0;"><strong>Password Changed</strong></p>
+              <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-light);">Jan 15, 2026 at 02:30 PM</p>
+            </li>
+            <li style="padding: 12px 0;">
+              <p style="margin: 0;"><strong>Course Enrolled</strong> - Web Development</p>
+              <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-light);">Jan 5, 2026 at 10:00 AM</p>
+            </li>
+          </ul>
+        </div>
+
+      </section>
+
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>

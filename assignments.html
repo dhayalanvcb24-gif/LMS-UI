@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignments - University LMS</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <h3>LMS</h3>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html">Courses</a>
+      <a class="active" href="assignments.html">Assignments</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Top Header -->
+    <header class="topbar">
+      <h2>Assignments & Submissions</h2>
+      <div class="topbar-right">
+        <div class="user-info">
+          <div class="user-name">
+            <strong>Your Assignments</strong>
+            <span>Spring 2026</span>
+          </div>
+          <img src="images/profile.jpg" alt="Profile" class="avatar">
+        </div>
+      </div>
+    </header>
+
+    <!-- Assignments Section -->
+    <section class="content">
+      <h3 style="margin-top: 0;">Pending & Submitted Assignments</h3>
+
+      <section class="assignment-list">
+
+        <!-- Assignment 1 - Pending -->
+        <article class="assignment-card">
+          <div class="assignment-details">
+            <h3>LMS UI Design</h3>
+            <p class="assignment-due">
+              <strong>Due Date:</strong> February 10, 2026
+            </p>
+            <p>Design a responsive Learning Management System interface using HTML and CSS.</p>
+          </div>
+          <span class="status pending">Pending</span>
+          <div class="assignment-actions">
+            <button class="btn btn-primary">Submit Now</button>
+          </div>
+        </article>
+
+        <!-- Assignment 2 - Pending -->
+        <article class="assignment-card">
+          <div class="assignment-details">
+            <h3>Python Data Analysis Project</h3>
+            <p class="assignment-due">
+              <strong>Due Date:</strong> February 15, 2026
+            </p>
+            <p>Analyze a dataset and create visualizations using Python and pandas library.</p>
+          </div>
+          <span class="status pending">Pending</span>
+          <div class="assignment-actions">
+            <button class="btn btn-primary">Submit Now</button>
+          </div>
+        </article>
+
+        <!-- Assignment 3 - Submitted -->
+        <article class="assignment-card">
+          <div class="assignment-details">
+            <h3>Database Design & Implementation</h3>
+            <p class="assignment-due">
+              <strong>Submitted:</strong> February 3, 2026
+            </p>
+            <p>Create a normalized database schema and implement it using SQL.</p>
+          </div>
+          <span class="status submitted">Submitted</span>
+          <div class="assignment-actions">
+            <button class="btn" disabled>Submitted</button>
+          </div>
+        </article>
+
+        <!-- Assignment 4 - Submitted -->
+        <article class="assignment-card">
+          <div class="assignment-details">
+            <h3>Web Development Mini Project</h3>
+            <p class="assignment-due">
+              <strong>Submitted:</strong> January 28, 2026
+            </p>
+            <p>Build a personal portfolio website with multiple pages and responsive design.</p>
+          </div>
+          <span class="status submitted">Submitted</span>
+          <div class="assignment-actions">
+            <button class="btn" disabled>Submitted</button>
+          </div>
+        </article>
+
+        <!-- Assignment 5 - Late -->
+        <article class="assignment-card">
+          <div class="assignment-details">
+            <h3>Digital Logic Design Project</h3>
+            <p class="assignment-due">
+              <strong>Due Date:</strong> February 1, 2026
+            </p>
+            <p>Design a simple sequential circuit and simulate its behavior.</p>
+          </div>
+          <span class="status late">Late</span>
+          <div class="assignment-actions">
+            <button class="btn btn-danger">Submit Late</button>
+          </div>
+        </article>
+
+        <!-- Assignment 6 - Pending -->
+        <article class="assignment-card">
+          <div class="assignment-details">
+            <h3>Software Engineering Case Study</h3>
+            <p class="assignment-due">
+              <strong>Due Date:</strong> February 20, 2026
+            </p>
+            <p>Analyze a real-world software project and document development practices.</p>
+          </div>
+          <span class="status pending">Pending</span>
+          <div class="assignment-actions">
+            <button class="btn btn-primary">Submit Now</button>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Submission Guidelines -->
+      <section class="card" style="margin-top: 40px;">
+        <h3>Submission Guidelines</h3>
+        <ul style="margin-left: 20px; color: var(--text-light);">
+          <li>Upload your assignment files in .pdf, .doc, .zip, or code format</li>
+          <li>Include your name and roll number in the document</li>
+          <li>Submissions must be made before the due date</li>
+          <li>Late submissions may attract a penalty</li>
+          <li>For technical issues, contact the instructor immediately</li>
+        </ul>
+      </section>
+
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>

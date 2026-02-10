@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - University LMS</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <h3>LMS</h3>
+    <nav>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="courses.html">Courses</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Top Header -->
+    <header class="topbar">
+      <h2>Dashboard</h2>
+      <div class="topbar-right">
+        <div class="user-info">
+          <div class="user-name">
+            <strong>Welcome, Student</strong>
+            <span>Computer Science</span>
+          </div>
+          <img src="images/profile.jpg" alt="Profile" class="avatar">
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <section class="content">
+      <h3 style="margin-top: 0;">Dashboard Overview</h3>
+      
+      <!-- Summary Cards Grid -->
+      <section class="dashboard-grid">
+        
+        <article class="dashboard-card enrolled">
+          <h4>Enrolled Courses</h4>
+          <div class="value">5</div>
+          <div class="card-footer">Active in semester</div>
+        </article>
+
+        <article class="dashboard-card attendance">
+          <h4>Attendance</h4>
+          <div class="value">92%</div>
+          <div class="card-footer">Current month</div>
+        </article>
+
+        <article class="dashboard-card assignments">
+          <h4>Assignments Due</h4>
+          <div class="value">3</div>
+          <div class="card-footer">This week</div>
+        </article>
+
+        <article class="dashboard-card gpa">
+          <h4>GPA / Score</h4>
+          <div class="value">8.5</div>
+          <div class="card-footer">Current semester</div>
+        </article>
+
+      </section>
+
+      <!-- Quick Links -->
+      <section style="margin-top: 40px;">
+        <h3>Quick Links</h3>
+        <div class="dashboard-grid">
+          <article class="card">
+            <h4 style="margin: 0 0 10px 0;">📚 Recent Courses</h4>
+            <p>Web Development</p>
+            <p>Data Structures</p>
+            <p>Database Management</p>
+          </article>
+
+          <article class="card">
+            <h4 style="margin: 0 0 10px 0;">📋 Upcoming Deadlines</h4>
+            <p>LMS UI Design - 10 Feb</p>
+            <p>Python Project - 15 Feb</p>
+            <p>Quiz - 18 Feb</p>
+          </article>
+
+          <article class="card">
+            <h4 style="margin: 0 0 10px 0;">📊 Performance</h4>
+            <p>Last Assignment: 9.2/10</p>
+            <p>Average: 8.5/10</p>
+            <p>Trend: Improving</p>
+          </article>
+
+          <article class="card">
+            <h4 style="margin: 0 0 10px 0;">⏰ Today's Schedule</h4>
+            <p>Web Dev - 09:00 AM</p>
+            <p>Database - 02:00 PM</p>
+            <p>Lab Session - 04:30 PM</p>
+          </article>
+        </div>
+      </section>
+
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
